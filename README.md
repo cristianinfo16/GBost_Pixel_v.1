@@ -1,17 +1,16 @@
-# GBost Pixel
+# GBost Pixel 1.1
 
-Launcher/game center nativo para Android con una introducción animada, biblioteca de juegos, recomendaciones y una burbuja flotante opcional.
+Launcher/game center nativo para Android con una biblioteca de juegos y un monitor flotante opcional.
 
 ## Funciones
 
-- Detecta juegos instalados que Android identifica como juegos y algunos títulos conocidos por su nombre (Roblox, Pokémon, LEGO y Minecraft).
-- Permite abrir un juego desde la biblioteca. El panel flotante solo se inicia cuando está activado y Android concedió el permiso de superposición.
-- Permite seleccionar uno o varios juegos y abrir sus páginas de ajustes del sistema para que el usuario gestione manualmente la caché.
-- Incluye consejos de configuración dentro de los juegos; no altera los juegos ni promete aumentar los FPS.
+- Detecta juegos instalados y muestra sus iconos. Toca el icono para abrir el juego.
+- La burbuja opcional muestra la memoria RAM libre y la batería del teléfono.
+- La app abre sin una pantalla de introducción.
 
 ## Límites de Android
 
-Android no permite que una app normal borre directamente la caché de otras aplicaciones ni fuerce sus FPS. El borrado se confirma manualmente en Ajustes del sistema. La burbuja necesita permiso de superposición y muestra una notificación persistente mientras está activa; se cierra con × o desde esa notificación.
+Android no permite que una app normal borre silenciosamente la caché de otras aplicaciones ni consulte su FPS, memoria privada o consumo exacto de batería. La burbuja necesita permiso de superposición y muestra una notificación persistente mientras está activa; se cierra desde el panel o su notificación. Esta app no modifica Roblox ni desbloquea shaders o FPS.
 
 ## Compilar
 
