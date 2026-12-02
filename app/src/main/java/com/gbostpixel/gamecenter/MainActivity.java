@@ -141,6 +141,10 @@ public class MainActivity extends Activity {
     }
 
     private void renderSettings() {
+        addHeading("Rendimiento del teléfono", "Ajustes nativos disponibles en tu dispositivo");
+        addSettingsButton("Frecuencia de pantalla", Settings.ACTION_DISPLAY_SETTINGS);
+        addSettingsButton("Batería y ahorro de energía", Settings.ACTION_BATTERY_SAVER_SETTINGS);
+
         addHeading("Panel flotante", "Monitor opcional mientras juegas");
         Switch overlaySwitch = new Switch(this);
         overlaySwitch.setText("Mostrar burbuja flotante");
@@ -163,6 +167,25 @@ public class MainActivity extends Activity {
 
         addHeading("Caché", "Controlada por Android");
         addCardText("Android no permite borrar desde otra app la caché privada de los juegos ni hacerlo en silencio. Por seguridad, esta app no modifica sus datos.");
+    }
+
+    private void addSettingsButton(String label, String action) {
+        TextView button = text(label, 15, Color.WHITE, true);
+        button.setGravity(Gravity.CENTER_VERTICAL);
+        button.setPadding(dp(15), 0, dp(15), 0);
+        button.setBackground(round(0xFF493B77, 14));
+        page.addView(button, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, dp(50)));
+        LinearLayout.LayoutParams params = (LinearLayout.LayoutParams) button.getLayoutParams();
+        params.bottomMargin = dp(9);
+        button.setLayoutParams(params);
+        button.setOnClickListener(v -> {
+            try {
+                startActivity(new Intent(action));
+            } catch (ActivityNotFoundException exception) {
+                Toast.makeText(this, "Este ajuste no está disponible en el teléfono.", Toast.LENGTH_SHORT).show();
+            }
+        });
     }
 
     private List<GameItem> findGames() {

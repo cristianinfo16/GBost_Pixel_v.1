@@ -1,4 +1,4 @@
-# GBost Pixel 1.1
+# GBost Pixel 1.2
 
 Launcher/game center nativo para Android con una biblioteca de juegos y un monitor flotante opcional.
 
@@ -6,6 +6,7 @@ Launcher/game center nativo para Android con una biblioteca de juegos y un monit
 
 - Detecta juegos instalados y muestra sus iconos. Toca el icono para abrir el juego.
 - La burbuja opcional muestra la memoria RAM libre y la batería del teléfono.
+- Incluye accesos a los ajustes del sistema para la frecuencia de pantalla y el ahorro de batería, si el dispositivo los ofrece.
 - La app abre sin una pantalla de introducción.
 
 ## Límites de Android
